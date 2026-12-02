@@ -298,11 +298,16 @@
       "id": "emurxofide6hne",
       "name": "شیرآقا",
       "role": "وسط کار",
-      "active": true,
+      "active": false,
       "createdAt": "1405-07-11",
-      "leftAt": null,
+      "leftAt": "1405-09-11",
       "startDate": null,
-      "inactivePeriods": []
+      "inactivePeriods": [
+        {
+          "from": "1405-09-11",
+          "to": null
+        }
+      ]
     },
     {
       "id": "emutyp4kvh6xfm",
@@ -2066,6 +2071,10 @@
   },
   "holidays": {},
   "logs": [
+    {
+      "ts": "2026-12-02T08:05:27.044Z",
+      "text": "اخراج نیرو: شیرآقا"
+    },
     {
       "ts": "2026-12-02T05:01:53.351Z",
       "text": "ثبت/ویرایش تردد امین رنگرز - ۱۱ آذر ۱۴۰۵"
