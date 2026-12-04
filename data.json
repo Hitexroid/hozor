@@ -223,11 +223,16 @@
       "id": "emtg8duhuywt1u",
       "name": "امین رنگرز",
       "role": "بسته‌بندی",
-      "active": true,
+      "active": false,
       "createdAt": "1405-06-08",
-      "leftAt": null,
+      "leftAt": "1405-09-14",
       "startDate": "1405-06-08",
-      "inactivePeriods": []
+      "inactivePeriods": [
+        {
+          "from": "1405-09-14",
+          "to": null
+        }
+      ]
     },
     {
       "id": "emtpu9i7alvmrp",
@@ -2092,6 +2097,10 @@
   },
   "holidays": {},
   "logs": [
+    {
+      "ts": "2026-12-04T20:54:50.770Z",
+      "text": "اخراج نیرو: امین رنگرز"
+    },
     {
       "ts": "2026-12-04T20:54:44.122Z",
       "text": "اخراج نیرو: مهدی موسوی"
