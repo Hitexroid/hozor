@@ -398,11 +398,16 @@
       "id": "emwem3rmuzt1gj",
       "name": "مهدی موسوی",
       "role": "وسط کار",
-      "active": true,
+      "active": false,
       "createdAt": "1405-08-22",
-      "leftAt": null,
+      "leftAt": "1405-09-14",
       "startDate": "1405-08-20",
-      "inactivePeriods": []
+      "inactivePeriods": [
+        {
+          "from": "1405-09-14",
+          "to": null
+        }
+      ]
     }
   ],
   "records": {
@@ -2087,6 +2092,10 @@
   },
   "holidays": {},
   "logs": [
+    {
+      "ts": "2026-12-04T20:54:44.122Z",
+      "text": "اخراج نیرو: مهدی موسوی"
+    },
     {
       "ts": "2026-12-04T20:54:09.979Z",
       "text": "ثبت/ویرایش تردد امین رنگرز - ۱۲ آذر ۱۴۰۵"
