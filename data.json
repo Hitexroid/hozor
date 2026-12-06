@@ -343,11 +343,16 @@
       "id": "emuwjdw7rvmnm4",
       "name": "جاوید",
       "role": "پولیش کار",
-      "active": true,
+      "active": false,
       "createdAt": "1405-07-14",
-      "leftAt": null,
+      "leftAt": "1405-09-15",
       "startDate": "1405-07-14",
-      "inactivePeriods": []
+      "inactivePeriods": [
+        {
+          "from": "1405-09-15",
+          "to": null
+        }
+      ]
     },
     {
       "id": "emv1x623vm68yt",
@@ -2115,6 +2120,10 @@
   },
   "holidays": {},
   "logs": [
+    {
+      "ts": "2026-12-06T09:12:34.816Z",
+      "text": "اخراج نیرو: جاوید"
+    },
     {
       "ts": "2026-12-06T09:12:10.590Z",
       "text": "ثبت/ویرایش تردد جاوید - ۱۵ آذر ۱۴۰۵"
