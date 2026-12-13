@@ -433,6 +433,16 @@
       "leftAt": null,
       "startDate": "1405-09-14",
       "inactivePeriods": []
+    },
+    {
+      "id": "emxldmigq37wlj",
+      "name": "سیلاب",
+      "role": "سنگ زن",
+      "active": true,
+      "createdAt": "1405-09-22",
+      "leftAt": null,
+      "startDate": "1405-09-14",
+      "inactivePeriods": []
     }
   ],
   "records": {
@@ -2160,10 +2170,15 @@
     "emw0i25ev0pzn2": {},
     "emwem3rmuzt1gj": {},
     "emutyq0ojcxw1m": {},
-    "emv1x623vm68yt": {}
+    "emv1x623vm68yt": {},
+    "emxa6s1jdshgnh": {}
   },
   "holidays": {},
   "logs": [
+    {
+      "ts": "2026-12-13T05:01:42.267Z",
+      "text": "افزودن نیرو: سیلاب (شروع به کار از 1405-09-14)"
+    },
     {
       "ts": "2026-12-13T04:59:27.679Z",
       "text": "اخراج نیرو: سلیم شاه"
@@ -4159,10 +4174,6 @@
     {
       "ts": "2026-07-26T20:30:33.493Z",
       "text": "افزودن نیرو: نورمحمد"
-    },
-    {
-      "ts": "2026-07-26T20:30:11.293Z",
-      "text": "افزودن نیرو: سیف الله"
     }
   ],
   "overtimeRules": [
